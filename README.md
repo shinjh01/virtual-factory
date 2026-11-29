@@ -58,3 +58,6 @@ PLC 한 대가 래더 361줄로 4라인 전체를 제어한다.
 - EV9 3D 모델: "2024 Kia EV9 GT-Line" by Ddiaz Design (Sketchfab), CC BY-NC-SA 4.0 — 1/10 로 줄이고 부품별로 잘라 고쳐 씀. 고친 모델도 같은 라이선스(비상업)
 - 로봇(HCR-3A) · PLC(XGB) · 소프트웨어(Rodi, XG5000) 이름은 실제 제품의 동작을 흉내 낸 것으로, 각 회사와 관계없는 개인 프로젝트
 - © 2026 Jihwan Shin
+
+## 라이선스
+포트폴리오 열람용 공개 — 무단 복제·재배포·재사용 금지 (All rights reserved). EV9 모델만 CC BY-NC-SA 4.0. 자세한 것은 [LICENSE](LICENSE).

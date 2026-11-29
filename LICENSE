@@ -1,0 +1,19 @@
+Copyright (c) 2026 Jihwan Shin. All rights reserved.
+
+This repository contains the built website of "Virtual Factory Simulator",
+published only so that it can be viewed as a portfolio.
+
+You may open and use the site in a web browser to look at it.
+Without prior written permission from the author, you may not copy,
+redistribute, re-host, modify, or reuse this site or any part of its code,
+design or layouts, in whole or in part.
+
+Exception: the EV9 3D model files in models/ (ev9-body.*, ev9-assy.*) are a
+modified version of "2024 Kia EV9 GT-Line" by Ddiaz Design and are licensed
+under CC BY-NC-SA 4.0 — see models/LICENSE-ev9.txt.
+
+---
+저작권 (c) 2026 신지환(Jihwan Shin). 모든 권리 보유.
+이 저장소의 사이트는 포트폴리오 열람용으로만 공개합니다. 브라우저에서 열어 보는 것 외에
+사이트와 코드·디자인·레이아웃의 전부 또는 일부를 저작자의 서면 허락 없이 복제·배포·재게시·
+수정·재사용할 수 없습니다. 예외: models/ 의 EV9 3D 모델은 CC BY-NC-SA 4.0 (models/LICENSE-ev9.txt).
