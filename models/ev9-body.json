@@ -1,0 +1,262 @@
+{
+ "license": "CC-BY-NC-SA-4.0",
+ "credit": "\"2024 Kia EV9 GT-Line\" by Ddiaz Design (sketchfab.com/ddiaz-design), modified",
+ "scale": 101.01333199504313,
+ "parts": {
+  "floor": {
+   "verts": 52580,
+   "tris": 27225,
+   "pos": 0,
+   "nor": 630960,
+   "idx": 788700,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "paint",
+     "start": 0,
+     "count": 81567
+    },
+    {
+     "cls": "carpet",
+     "start": 81567,
+     "count": 108
+    }
+   ],
+   "min": [
+    -254.2,
+    28.8,
+    -99.9
+   ],
+   "max": [
+    252.5,
+    119.7,
+    99.9
+   ]
+  },
+  "sideL": {
+   "verts": 28587,
+   "tris": 9529,
+   "pos": 952052,
+   "nor": 1295096,
+   "idx": 1380860,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "paint",
+     "start": 0,
+     "count": 28587
+    }
+   ],
+   "min": [
+    -248.5,
+    32,
+    -100
+   ],
+   "max": [
+    250.2,
+    181.3,
+    0.4
+   ]
+  },
+  "sideR": {
+   "verts": 30324,
+   "tris": 10108,
+   "pos": 1438036,
+   "nor": 1801924,
+   "idx": 1892896,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "paint",
+     "start": 0,
+     "count": 30324
+    }
+   ],
+   "min": [
+    -248.5,
+    32,
+    -3.3
+   ],
+   "max": [
+    250.2,
+    181.3,
+    100
+   ]
+  },
+  "roof": {
+   "verts": 10158,
+   "tris": 3386,
+   "pos": 1953544,
+   "nor": 2075440,
+   "idx": 2105916,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "paint",
+     "start": 0,
+     "count": 10158
+    }
+   ],
+   "min": [
+    -199,
+    156,
+    -75.5
+   ],
+   "max": [
+    59.4,
+    181.4,
+    75.5
+   ]
+  },
+  "hood": {
+   "verts": 4743,
+   "tris": 1581,
+   "pos": 2126232,
+   "nor": 2183148,
+   "idx": 2197380,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "paint",
+     "start": 0,
+     "count": 4743
+    }
+   ],
+   "min": [
+    93.5,
+    79.9,
+    -94
+   ],
+   "max": [
+    246.8,
+    136.2,
+    94
+   ]
+  },
+  "doorFL": {
+   "verts": 5471,
+   "tris": 2940,
+   "pos": 2206868,
+   "nor": 2272520,
+   "idx": 2288936,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "paint",
+     "start": 0,
+     "count": 8820
+    }
+   ],
+   "min": [
+    -13.5,
+    35.7,
+    -100.1
+   ],
+   "max": [
+    111,
+    165.4,
+    -69.3
+   ]
+  },
+  "doorFR": {
+   "verts": 5608,
+   "tris": 3021,
+   "pos": 2306576,
+   "nor": 2373872,
+   "idx": 2390696,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "paint",
+     "start": 0,
+     "count": 9063
+    }
+   ],
+   "min": [
+    -13.5,
+    35.7,
+    69.3
+   ],
+   "max": [
+    111,
+    165.4,
+    100.1
+   ]
+  },
+  "doorRL": {
+   "verts": 5353,
+   "tris": 2908,
+   "pos": 2408824,
+   "nor": 2473060,
+   "idx": 2489120,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "paint",
+     "start": 0,
+     "count": 8724
+    }
+   ],
+   "min": [
+    -124.4,
+    34,
+    -100.1
+   ],
+   "max": [
+    0,
+    165.6,
+    -68.1
+   ]
+  },
+  "doorRR": {
+   "verts": 5286,
+   "tris": 2876,
+   "pos": 2506568,
+   "nor": 2570000,
+   "idx": 2585860,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "paint",
+     "start": 0,
+     "count": 8628
+    }
+   ],
+   "min": [
+    -124.4,
+    34,
+    68.1
+   ],
+   "max": [
+    0,
+    165.6,
+    100.1
+   ]
+  },
+  "tailgate": {
+   "verts": 38424,
+   "tris": 12808,
+   "pos": 2603116,
+   "nor": 3064204,
+   "idx": 3179476,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "paint",
+     "start": 0,
+     "count": 38424
+    }
+   ],
+   "min": [
+    -250.4,
+    73.8,
+    -75.3
+   ],
+   "max": [
+    -189.3,
+    173.3,
+    75.3
+   ]
+  }
+ }
+}

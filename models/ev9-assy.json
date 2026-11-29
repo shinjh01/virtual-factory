@@ -1,0 +1,467 @@
+{
+ "license": "CC-BY-NC-SA-4.0",
+ "credit": "\"2024 Kia EV9 GT-Line\" by Ddiaz Design (sketchfab.com/ddiaz-design), modified",
+ "scale": 101.01333199504313,
+ "parts": {
+  "seats": {
+   "verts": 29767,
+   "tris": 53813,
+   "pos": 0,
+   "nor": 357204,
+   "idx": 446508,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "plastic",
+     "start": 0,
+     "count": 55080
+    },
+    {
+     "cls": "seatLight",
+     "start": 55080,
+     "count": 9090
+    },
+    {
+     "cls": "seat",
+     "start": 64170,
+     "count": 91944
+    },
+    {
+     "cls": "black",
+     "start": 156114,
+     "count": 3558
+    },
+    {
+     "cls": "chrome",
+     "start": 159672,
+     "count": 1767
+    }
+   ],
+   "min": [
+    -183.4,
+    45.4,
+    -79
+   ],
+   "max": [
+    139.6,
+    152.9,
+    79
+   ]
+  },
+  "doorFL": {
+   "verts": 4788,
+   "tris": 8573,
+   "pos": 769388,
+   "nor": 826844,
+   "idx": 841208,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "paint",
+     "start": 0,
+     "count": 24060
+    },
+    {
+     "cls": "glass",
+     "start": 24060,
+     "count": 1659
+    }
+   ],
+   "min": [
+    -14.7,
+    29,
+    -115.1
+   ],
+   "max": [
+    106.6,
+    167.2,
+    -71
+   ]
+  },
+  "doorFR": {
+   "verts": 4374,
+   "tris": 7835,
+   "pos": 892648,
+   "nor": 945136,
+   "idx": 958260,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "paint",
+     "start": 0,
+     "count": 21846
+    },
+    {
+     "cls": "glass",
+     "start": 21846,
+     "count": 1659
+    }
+   ],
+   "min": [
+    -14.7,
+    29,
+    71
+   ],
+   "max": [
+    106.6,
+    167.3,
+    115.1
+   ]
+  },
+  "doorRL": {
+   "verts": 2247,
+   "tris": 3975,
+   "pos": 1005272,
+   "nor": 1032236,
+   "idx": 1038980,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "glass",
+     "start": 0,
+     "count": 240
+    },
+    {
+     "cls": "paint",
+     "start": 240,
+     "count": 11685
+    }
+   ],
+   "min": [
+    -123.7,
+    28.6,
+    -100
+   ],
+   "max": [
+    0,
+    167.3,
+    -69.4
+   ]
+  },
+  "doorRR": {
+   "verts": 2247,
+   "tris": 3975,
+   "pos": 1062832,
+   "nor": 1089796,
+   "idx": 1096540,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "glass",
+     "start": 0,
+     "count": 240
+    },
+    {
+     "cls": "paint",
+     "start": 240,
+     "count": 11685
+    }
+   ],
+   "min": [
+    -123.7,
+    28.6,
+    69.4
+   ],
+   "max": [
+    0,
+    167.3,
+    100
+   ]
+  },
+  "glassF": {
+   "verts": 645,
+   "tris": 1002,
+   "pos": 1120392,
+   "nor": 1128132,
+   "idx": 1130068,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "glass",
+     "start": 0,
+     "count": 3006
+    }
+   ],
+   "min": [
+    -130,
+    115.5,
+    -79.8
+   ],
+   "max": [
+    137.8,
+    178.7,
+    80.1
+   ]
+  },
+  "glassR": {
+   "verts": 732,
+   "tris": 1192,
+   "pos": 1136080,
+   "nor": 1144864,
+   "idx": 1147060,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "glass",
+     "start": 0,
+     "count": 3576
+    }
+   ],
+   "min": [
+    -243,
+    123.3,
+    -82.7
+   ],
+   "max": [
+    -105.1,
+    163.5,
+    82.6
+   ]
+  },
+  "lightF": {
+   "verts": 6313,
+   "tris": 9861,
+   "pos": 1154212,
+   "nor": 1229968,
+   "idx": 1248908,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "plastic",
+     "start": 0,
+     "count": 4857
+    },
+    {
+     "cls": "chrome",
+     "start": 4857,
+     "count": 6294
+    },
+    {
+     "cls": "black",
+     "start": 11151,
+     "count": 13188
+    },
+    {
+     "cls": "lens",
+     "start": 24339,
+     "count": 5244
+    }
+   ],
+   "min": [
+    181.1,
+    67.7,
+    -92.1
+   ],
+   "max": [
+    250.9,
+    113.8,
+    92.1
+   ]
+  },
+  "lightR": {
+   "verts": 4505,
+   "tris": 7725,
+   "pos": 1308076,
+   "nor": 1362136,
+   "idx": 1375652,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "plastic",
+     "start": 0,
+     "count": 9840
+    },
+    {
+     "cls": "chrome",
+     "start": 9840,
+     "count": 1590
+    },
+    {
+     "cls": "red",
+     "start": 11430,
+     "count": 3996
+    },
+    {
+     "cls": "black",
+     "start": 15426,
+     "count": 4443
+    },
+    {
+     "cls": "lens",
+     "start": 19869,
+     "count": 3306
+    }
+   ],
+   "min": [
+    -242.9,
+    52.5,
+    -91.7
+   ],
+   "max": [
+    -201.9,
+    160.6,
+    91.6
+   ]
+  },
+  "wheelFL": {
+   "verts": 3425,
+   "tris": 6052,
+   "pos": 1422004,
+   "nor": 1463104,
+   "idx": 1473380,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "chrome",
+     "start": 0,
+     "count": 867
+    },
+    {
+     "cls": "black",
+     "start": 867,
+     "count": 10185
+    },
+    {
+     "cls": "plastic",
+     "start": 11052,
+     "count": 1854
+    },
+    {
+     "cls": "tire",
+     "start": 12906,
+     "count": 5250
+    }
+   ],
+   "min": [
+    124.4,
+    0,
+    -102.5
+   ],
+   "max": [
+    203.9,
+    79.5,
+    -70.4
+   ]
+  },
+  "wheelFR": {
+   "verts": 3410,
+   "tris": 6015,
+   "pos": 1509692,
+   "nor": 1550612,
+   "idx": 1560844,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "chrome",
+     "start": 0,
+     "count": 840
+    },
+    {
+     "cls": "black",
+     "start": 840,
+     "count": 10128
+    },
+    {
+     "cls": "plastic",
+     "start": 10968,
+     "count": 1809
+    },
+    {
+     "cls": "tire",
+     "start": 12777,
+     "count": 5268
+    }
+   ],
+   "min": [
+    124.2,
+    0,
+    70.4
+   ],
+   "max": [
+    203.7,
+    79.5,
+    102.5
+   ]
+  },
+  "wheelRL": {
+   "verts": 3407,
+   "tris": 6013,
+   "pos": 1596936,
+   "nor": 1637820,
+   "idx": 1648044,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "chrome",
+     "start": 0,
+     "count": 816
+    },
+    {
+     "cls": "black",
+     "start": 816,
+     "count": 10203
+    },
+    {
+     "cls": "plastic",
+     "start": 11019,
+     "count": 1770
+    },
+    {
+     "cls": "tire",
+     "start": 12789,
+     "count": 5250
+    }
+   ],
+   "min": [
+    -188.6,
+    0,
+    -102.5
+   ],
+   "max": [
+    -109.2,
+    79.5,
+    -70.4
+   ]
+  },
+  "wheelRR": {
+   "verts": 3417,
+   "tris": 6035,
+   "pos": 1684124,
+   "nor": 1725128,
+   "idx": 1735380,
+   "idx32": false,
+   "groups": [
+    {
+     "cls": "chrome",
+     "start": 0,
+     "count": 879
+    },
+    {
+     "cls": "black",
+     "start": 879,
+     "count": 10134
+    },
+    {
+     "cls": "plastic",
+     "start": 11013,
+     "count": 1842
+    },
+    {
+     "cls": "tire",
+     "start": 12855,
+     "count": 5250
+    }
+   ],
+   "min": [
+    -188.9,
+    0,
+    70.4
+   ],
+   "max": [
+    -109.4,
+    79.6,
+    102.5
+   ]
+  }
+ }
+}

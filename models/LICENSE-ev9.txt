@@ -1,0 +1,16 @@
+ev9-body.bin / ev9-body.json / ev9-assy.bin / ev9-assy.json
+
+This work is based on "2024 Kia EV9 GT-Line"
+(https://sketchfab.com/3d-models/2024-kia-ev9-gt-line-1e3c87edd3224342bc4eac5bf15a2d90)
+by Ddiaz Design (https://sketchfab.com/ddiaz-design)
+licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+Modified:
+- ev9-body: the painted body shell with thin black trims, bumpers and grille merged into one body color,
+  scaled to 1/10 (501 mm), cut into 10 body parts (floor, side outer L/R, roof, hood, front/rear doors L/R,
+  tailgate) and a flat floor pan was added — by scripts/ev9-model/convert.mjs.
+- ev9-assy: interior (seats), door trims/glass, windows, head/rear lights and wheels, simplified
+  (vertices merged, small pieces removed, door trims recolored) — by scripts/ev9-model/convert-assy.mjs.
+Brand logos and badges were left out.
+These modified models are shared under the same license (CC-BY-NC-SA-4.0). Non-commercial use only.
+The rest of this project (code, layouts, scripts) is not covered by this license.
