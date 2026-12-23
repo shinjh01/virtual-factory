@@ -2,9 +2,9 @@
 
 **▶ 열기: https://shinjh01.github.io/virtual-factory/**
 
-브라우저에서 돌아가는 3D 가상 자동차 공장. 협동로봇 16대, 무인 운반차(AGV) 4대, PLC 1대가 프레스 · 차체 용접 · 도장 · 조립 4개 라인을 **한 흐름으로 이어** 코일(말린 철판)에서 완성차까지 만든다. 생산 현황판이 어디가 느린지 재서 알려 주고, 로봇을 고장 내면 어느 라인이 얼마나 밀리는지 보여 준다. 설치 · 서버 · 로그인 없음 (PC 크롬 · 엣지 권장, 휴대폰에서도 볼 수 있음).
+브라우저에서 돌아가는 3D 가상 자동차 공장. 협동로봇 16대, 무인 운반차(AGV) 4대, PLC 1대가 프레스 · 차체 용접 · 도장 · 조립 4개 라인을 **한 흐름으로 이어** 코일(말린 철판)에서 완성차까지 만든다. 생산 현황판이 어디가 느린지 재서 알려 주고, 로봇이 고장 나면 어느 라인이 얼마나 밀리고 완성차가 얼마나 덜 나오는지 보여 준다. 설치 · 서버 · 로그인 없음 (PC 크롬 · 엣지 권장, 휴대폰에서도 볼 수 있음).
 
-*A browser-based isometric 3D car factory. 16 cobots running real Rodi (JavaScript) scripts, 4 under-ride AGVs and an LS XGB PLC running XG5000 ladder logic (20 ms scan) turn steel coil into finished cars across four connected lines: press, body welding, paint and assembly. A production board measures cycle time against takt time, points at the bottleneck, and shows how a robot breakdown spreads from line to line. TypeScript + Three.js.*
+*A browser-based isometric 3D car factory. 16 cobots running real Rodi (JavaScript) scripts, 4 under-ride AGVs and an LS XGB PLC running XG5000 ladder logic (20 ms scan) turn steel coil into finished cars across four connected lines: press, body welding, paint and assembly. A production board measures cycle time against takt time, points at the bottleneck, shows how a robot breakdown spreads from line to line, and measures how much output random breakdowns cost. TypeScript + Three.js.*
 
 이 저장소에는 빌드 결과(사이트)만 있다. 소스 코드는 비공개.
 
@@ -34,7 +34,7 @@
 | C Paint | 전착조 → 도장 부스(칠한 만큼 색이 바뀜) → 건조로(광택) | 4 | AGV-2 가 대차째 D 로 |
 | D Assembly | 유리 → 라이트 → 바퀴 4 → 문 4 = 부품 12개 → 완성차 | 4 | AGV-3 이 완성차를 출고하고 빈 대차를 B 로 |
 
-PLC 한 대가 래더(IL 434줄)로 4개 라인과 AGV 4대를 모두 제어한다.
+PLC 한 대가 래더(IL 459줄)로 4개 라인과 AGV 4대를 모두 제어한다.
 
 ## 2. AGV (무인 운반차)
 - 높이 0.2m 의 얇은 차가 컨베이어 끝이나 받침대 **밑으로 들어가 통째로 들어 올린다**
@@ -53,6 +53,8 @@ PLC 한 대가 래더(IL 434줄)로 4개 라인과 AGV 4대를 모두 제어한�
 - 로봇 한 대를 1 · 3 · 5 · 10분 동안(또는 직접 고칠 때까지) 멈춘다. 고치면 **멈춘 데서 이어서** 하고, PLC 에는 FAULT 신호가 간다
 - 라인마다 언제부터, 왜(고장 · 막힘 · 기다림), **평소보다 얼마나 더 섰는지**를 시간 막대로 보여 주고, 완성차가 늦은 시간을 센다
 - 예: 데모에서 일하던 로봇을 3분 멈추면 완성차는 라인 A 약 1분, C · D 약 2분, 가장 느린 라인 B 는 최대 3분 늦는다. 병목이 아닌 라인은 평소 기다리던 시간이 고장을 일부 받아 내기 때문이다
+- **저절로 나는 고장**을 켜면 일하던 로봇이 가끔 스스로 멈췄다가 고쳐진다. 얼마나 자주(평균 5분 ~ 1시간에 한 번) 나고 고치는 데 얼마나 걸리는지(평균 1 ~ 10분)를 고르면, 먼저 고장 없는 평소 속도를 재고 **시간당 대수가 몇 % 줄었는지, 완성차가 몇 대 덜 나왔는지** 견준다
+- 예: 평균 5분에 한 번 고장 나고 고치는 데 평균 3분이면, 데모는 시간당 20.6대에서 약 15대로 줄어든다(8시간어치를 돌린 평균). 금방 차이가 보이게 실제 공장보다 훨씬 잦게 잡은 값이다
 
 ## 5. 로봇 + 스크립트
 - **한화 HCR-3A** 6축 협동로봇. 정기구학 · 역기구학을 직접 구현 — Rodi 앱이 보여 주는 TCP 값과 0.01mm · 0.01° 까지 일치 확인
@@ -65,6 +67,7 @@ PLC 한 대가 래더(IL 434줄)로 4개 라인과 AGV 4대를 모두 제어한�
 ## 6. PLC + 래더
 - **LS XGB (XBC-DR30SU)** + 확장 모듈(입력 32점 · 출력 32점)
 - XG5000 에서 **니모닉(IL)을 복사해 붙여 넣으면 래더로 그려 주고**, PLC 에 쓰고 RUN → **20ms 스캔** 실행 · 모니터링(켜진 접점 · 코일 색)
+- 래더 글 읽기는 LS ELECTRIC 명령어집(XGK/XGB)의 표기와 예제에 맞춰 시험했다. 아직 못 돌리는 명령은 줄 번호와 함께 알려 준다
 - 명령: LOAD · AND · OR(부정 · 펄스), OUT · SET · RST, MPUSH · MLOAD · MPOP, TON, CTU · CTD · CTUD, MOV, ADD · SUB · MUL · DIV, INC · DEC, CMP, BRST
 - 디바이스: P(입출력) · M · K(유지) · T · C. XG5000 변수 · 설명 CSV 를 불러오면 래더에 이름 · 설명 표시
 - 제어반 앞면 창: 입출력 LED, 입력 강제, RUN / STOP
@@ -74,7 +77,7 @@ PLC 한 대가 래더(IL 434줄)로 4개 라인과 AGV 4대를 모두 제어한�
 - **TypeScript(strict) + Three.js + Vite**, 서버 없이 브라우저만. 저장은 localStorage + JSON 내보내기 · 불러오기(형식 버전 · 변환 함수)
 - 시뮬레이션 로직(PLC 스캔, 스크립트 실행, 관절 보간, 충돌, AGV 길 찾기, 생산 시간 재기, 고장이 번지는 셈)을 화면과 완전히 분리 → 브라우저 없이 같은 코드로 시나리오를 돌려 디버깅
 - 고정 시간 간격(tick) 시뮬레이션, 그리기는 바뀐 때만. 공장 전체 1× · 2× · 4× 배속
-- 테스트: 단위 782개(Vitest) + 브라우저 125개(Playwright)
+- 테스트: 단위 829개(Vitest) + 브라우저 133개(Playwright)
 
 ## 출처 · 라이선스
 - EV9 3D 모델: "2024 Kia EV9 GT-Line" by Ddiaz Design (Sketchfab), CC BY-NC-SA 4.0 — 1/10 로 줄이고 부품별로 잘라 고쳐 씀. 고친 모델도 같은 라이선스(비상업)
