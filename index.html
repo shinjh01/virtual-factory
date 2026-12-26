@@ -6,9 +6,11 @@
     <meta name="author" content="Jihwan Shin" />
     <meta name="description" content="Virtual car factory simulator (cobots + PLC) by Jihwan Shin" />
     <link rel="icon" type="image/svg+xml" href="/virtual-factory/favicon.svg" />
+    <!-- 화이트를 골라 둔 사람에게 열 때 어두운 화면이 번쩍이지 않게, 스타일보다 먼저 (값의 주인은 src/core/settings.ts) -->
+    <script>try { const s = JSON.parse(localStorage.getItem('vfs.settings')); if (s.version === 1 && s.theme === 'light') document.documentElement.dataset.theme = 'light'; } catch {}</script>
     <title>가상 공장 시뮬레이터 — Jihwan Shin</title>
-    <script type="module" crossorigin src="/virtual-factory/assets/index-C-jYN8DV.js"></script>
-    <link rel="stylesheet" crossorigin href="/virtual-factory/assets/index-CsGlCI1U.css">
+    <script type="module" crossorigin src="/virtual-factory/assets/index-DbKl4iLh.js"></script>
+    <link rel="stylesheet" crossorigin href="/virtual-factory/assets/index-B1xIX1Mi.css">
   </head>
   <body>
     <div id="app" data-testid="app"></div>
